@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-03T22:28:08+0800",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a04a08f6-0aff-4526-8b14-085b944c1df1",
+            "violations": [
+                {
+                    "description": "符号 'Crystal_GND24' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 Y1 [Crystal_GND24]",
+                            "pos": {
+                                "x": 2.7559,
+                                "y": 2.794
+                            },
+                            "uuid": "65b21be7-1039-4201-a21c-8ffec4bdea69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "HE60.kicad_sch"
+}

@@ -1,0 +1,1 @@
+PASS all 768 fixed/RT/continuous RT actuation configurations (0..255); resting, full travel, held at bottom and fully released, matrix and keyboard bit checked.

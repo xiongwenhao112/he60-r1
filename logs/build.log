@@ -1,0 +1,169 @@
+Processing he60-v2 (board: genericAT32F405RCT7; framework: at32firmlib; platform: https://github.com/ArteryTek/platform-arterytekat32.git)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+work/firmware-venv/bin/python -m pip install pip --upgrade
+Requirement already satisfied: pip in work/firmware-venv/lib/python3.12/site-packages (26.3)
+work/firmware-venv/bin/python -m pip install pydantic --upgrade
+Requirement already satisfied: pydantic in work/firmware-venv/lib/python3.12/site-packages (2.14.4)
+Requirement already satisfied: annotated-types>=0.6.0 in work/firmware-venv/lib/python3.12/site-packages (from pydantic) (0.8.0)
+Requirement already satisfied: pydantic-core==2.50.5 in work/firmware-venv/lib/python3.12/site-packages (from pydantic) (2.50.5)
+Requirement already satisfied: typing-extensions>=4.16.0 in work/firmware-venv/lib/python3.12/site-packages (from pydantic) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.4 in work/firmware-venv/lib/python3.12/site-packages (from pydantic) (0.4.5)
+Uncompressed metadata size: 13869 bytes
+Compressed metadata size: 1020 bytes
+CONFIGURATION: https://docs.platformio.org/page/boards/arterytekat32/genericAT32F405RCT7.html
+PLATFORM: ArteryTek AT32 (2.0.0+sha.7313140) > AT32F405RCT7 (96K/102K RAM. 256K Flash)
+HARDWARE: AT32F405RCT7 216MHz, 102KB RAM, 256KB Flash
+DEBUG: Current (atlink) External (atlink, atlink_dap_v2, cmsis-dap, jlink, stlink)
+PACKAGES: 
+ - tool-dfuutil @ 1.11.241029 
+ - tool-openocd-at32 @ 0.1100.260710+sha.4a6badf 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 1 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- TinyUSB @ 0.20.0+sha.3af1bec
+Building in release mode
+Compiling .pio/build/he60-v2/src/advanced_keys.o
+Compiling .pio/build/he60-v2/src/commands.o
+Compiling .pio/build/he60-v2/src/crc32.o
+Compiling .pio/build/he60-v2/src/deferred_actions.o
+Compiling .pio/build/he60-v2/src/eeconfig.o
+Compiling .pio/build/he60-v2/src/flash.o
+Compiling .pio/build/he60-v2/src/hardware/at32f405xx/analog.o
+Compiling .pio/build/he60-v2/src/hardware/at32f405xx/board.o
+Compiling .pio/build/he60-v2/src/hardware/at32f405xx/crc32.o
+Compiling .pio/build/he60-v2/src/hardware/at32f405xx/flash.o
+Compiling .pio/build/he60-v2/src/hardware/at32f405xx/timer.o
+Compiling .pio/build/he60-v2/src/hid.o
+Compiling .pio/build/he60-v2/src/keycodes.o
+Compiling .pio/build/he60-v2/src/layout.o
+Compiling .pio/build/he60-v2/src/main.o
+Compiling .pio/build/he60-v2/src/matrix.o
+Compiling .pio/build/he60-v2/src/migration.o
+Compiling .pio/build/he60-v2/src/usb_descriptors.o
+Compiling .pio/build/he60-v2/src/wear_leveling.o
+Compiling .pio/build/he60-v2/src/xinput.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/audio/audio_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/bth/bth_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/cdc/cdc_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/cdc/cdc_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/cdc/cdc_rndis_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/dfu/dfu_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/dfu/dfu_rt_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/hid/hid_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/hid/hid_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/midi/midi_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/midi/midi_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/msc/msc_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/msc/msc_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/mtp/mtp_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/net/ecm_rndis_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/net/ncm_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/usbtmc/usbtmc_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/vendor/vendor_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/vendor/vendor_host.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/class/video/video_device.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/common/tusb_fifo.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/device/usbd.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/device/usbd_control.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/host/hub.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/host/usbh.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/analog/max3421/hcd_max3421.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/bridgetek/ft9xx/dcd_ft9xx.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/chipidea/ci_fs/dcd_ci_fs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/chipidea/ci_hs/dcd_ci_hs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/chipidea/ci_hs/hcd_ci_hs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/dialog/da146xx/dcd_da146xx.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/ehci/ehci.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/mentor/musb/dcd_musb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/mentor/musb/hcd_musb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/pic/dcd_pic.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/pic32mz/dcd_pic32mz.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/samd/dcd_samd.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/samd/hcd_samd.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/samg/dcd_samg.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/microchip/samx7x/dcd_samx7x.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/mindmotion/mm32/dcd_mm32f327x_otg.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nordic/nrf5x/dcd_nrf5x.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nuvoton/nuc120/dcd_nuc120.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nuvoton/nuc121/dcd_nuc121.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nuvoton/nuc505/dcd_nuc505.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nxp/khci/dcd_khci.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nxp/khci/hcd_khci.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nxp/lpc17_40/dcd_lpc17_40.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/nxp/lpc_ip3511/dcd_lpc_ip3511.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/ohci/ohci.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/raspberrypi/pio_usb/dcd_pio_usb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/raspberrypi/pio_usb/hcd_pio_usb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/raspberrypi/rp2040/dcd_rp2040.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/raspberrypi/rp2040/hcd_rp2040.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/raspberrypi/rp2040/rp2040_usb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/renesas/rusb2/dcd_rusb2.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/renesas/rusb2/hcd_rusb2.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/renesas/rusb2/rusb2_common.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/sony/cxd56/dcd_cxd56.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/st/stm32_fsdev/dcd_stm32_fsdev.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/st/typec/typec_stm32.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/sunxi/dcd_sunxi_musb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/synopsys/dwc2/dcd_dwc2.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/synopsys/dwc2/dwc2_common.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/synopsys/dwc2/hcd_dwc2.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/template/dcd_template.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/template/hcd_template.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/ti/msp430x5xx/dcd_msp430x5xx.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/valentyusb/eptri/dcd_eptri.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/wch/dcd_ch32_usbfs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/wch/dcd_ch32_usbhs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/portable/wch/hcd_ch32_usbfs.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/tusb.o
+Compiling .pio/build/he60-v2/lib80e/TinyUSB/typec/usbc.o
+Compiling .pio/build/he60-v2/cmsis/startup/gcc/startup_at32f402_405.o
+Compiling .pio/build/he60-v2/cmsis/system_at32f402_405.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_acc.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_adc.o
+Archiving .pio/build/he60-v2/lib80e/libTinyUSB.a
+Archiving .pio/build/he60-v2/libcmsis.a
+Indexing .pio/build/he60-v2/lib80e/libTinyUSB.a
+Compiling .pio/build/he60-v2/driver/at32f402_405_can.o
+Indexing .pio/build/he60-v2/libcmsis.a
+Compiling .pio/build/he60-v2/driver/at32f402_405_crc.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_crm.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_debug.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_dma.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_ertc.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_exint.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_flash.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_gpio.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_i2c.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_misc.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_pwc.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_qspi.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_scfg.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_spi.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_tmr.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_usart.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_usb.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_wdt.o
+Compiling .pio/build/he60-v2/driver/at32f402_405_wwdt.o
+Archiving .pio/build/he60-v2/libdriver.a
+Indexing .pio/build/he60-v2/libdriver.a
+Linking .pio/build/he60-v2/firmware.elf
+Exporting Symbols
+Building .pio/build/he60-v2/firmware.hex
+Checking size .pio/build/he60-v2/firmware.elf
+Building .pio/build/he60-v2/firmware.bin
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  14.2% (used 14880 bytes from 104448 bytes)
+Flash: [=         ]  13.6% (used 35544 bytes from 262144 bytes)
+Adding dfu suffix to firmware.bin
+dfu-suffix (dfu-util) 0.11
+
+Copyright 2011-2012 Stefan Schmidt, 2013-2020 Tormod Volden
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+
+Suffix successfully added to file
+========================= [SUCCESS] Took 7.09 seconds =========================

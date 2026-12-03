@@ -1,0 +1,8 @@
+PTH round before/after 2131 2131 slots before/after 8 8
+NPTH round before/after 195 187 slots before/after 0 4
+Nonplated routed slot (mm): 135.524 -85.2 137.27 -85.2 tool 1.750
+Nonplated routed slot (mm): 253.951 -66.15 254.586 -66.15 tool 1.750
+Nonplated routed slot (mm): 261.095 -9.0 261.73 -9.0 tool 1.750
+Nonplated routed slot (mm): 270.62 -9.0 271.255 -9.0 tool 1.750
+USB shell and revised plated-slot copper flashes verified on both sides; separate mask openings on both faces
+BOM / supplier CPL 19 groups 252 placements; all origins and sides match native export; all assembly rotations preserved from upstream supplier file

@@ -1,0 +1,2 @@
+writes 84192 erased sectors 36
+PASS 3 clean-RAM simulated boots restore all 16 layouts and USB preference; 19000 keymap write commands and a fourth boot recover last mapping; CRC and flash peripherals modeled.

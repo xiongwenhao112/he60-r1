@@ -1,0 +1,4 @@
+PASS actual reset vector -> main, data copied, BSS cleared, stack aligned and boot flag preserved, SRAM model KiB 96
+PASS actual reset vector -> main, data copied, BSS cleared, stack aligned and boot flag preserved, SRAM model KiB 102
+PASS application DFU reset request and one-shot handoff to a modeled AT32 system-ROM entry; ROM USB stack not executed
+{'bin': 'be934f920f0a8bd11c939301cf87a97ae6977171dd45315048ee5ed6dd8ca263', 'file_size': 35568, 'payload_size': 35552, 'elf': '3eb7143f204c3661359dbb4e4a5c3fcb5d7a657680454ff57522ae681cff44b8', 'stack': '0x20017ff8', 'flag': '0x20017ffc'}

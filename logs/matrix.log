@@ -1,0 +1,4 @@
+BOM: 19 distinct items, 252 placements; missing LCSC codes: 19
+CPL: 252 placements; extras vs BOM: Counter()
+CPL vs KiCad footprint origin deltas > 0.001mm: [] 0
+Hardware/firmware: 69/69 unique Hall sensor routes, 9/9 ADC inputs, 3/3 mux select lines match.

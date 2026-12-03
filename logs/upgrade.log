@@ -1,0 +1,10 @@
+ELF SHA256 3eb7143f204c3661359dbb4e4a5c3fcb5d7a657680454ff57522ae681cff44b8
+PASS DMA ISR 8 groups, 69-channel routing, coherent publication, stale reads, skipped frames, rollover, 6/20 us timer register and invalid values
+PASS two producer frames interrupt a foreground copy; torn snapshot discarded, latest complete snapshot accepted
+PASS simulated USB microframes: 1 ms cadence rejected, qualified 125 us cadence, 1000 sequential sweeps, unfinished sweep counted, bad cadence unlock, missing-SOF fallback, wraparound, USB reset/rate prerequisites
+PASS HS 1/2/4/8 kHz descriptors, FS fallback and opposite-speed descriptors, cached configuration reload and legacy options incl. XInput
+PASS 69 isolated, 100 full-matrix cycles, per-key thresholds, RT and continuous RT; stepped press/release 1 6 fresh frames; invariant at 1/2/4/8 calls per frame; 1000 synthetic idle frames ±8 ADC codes
+PASS 8-key NKRO, BIOS 8-byte packets and released slots, hidden key recovery, busy endpoint keeps complete tap, immediate error and completion error retries, overflow final release, reconnect resync
+PASS SOCD last/primary/secondary/neutral, depth priority and ties in both orders, four DKS phases, tap-hold tap and hold, toggle on/off
+PASS remap, save/read configuration and use all 16 profile/layer combinations, invalid profile/layer/range rejection
+PASS XInput via mapping command, partial/full/released trigger values 180 255 0 ; buffer stable while busy and failures retried

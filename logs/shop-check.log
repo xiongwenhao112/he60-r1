@@ -1,0 +1,1 @@
+PASS all 9 Gerber layers and both PTH and NPTH drill files reproduced from delivered KiCad source; each command matches after excluding creation timestamps. The 252-position CPL and BOM equal the audited files.

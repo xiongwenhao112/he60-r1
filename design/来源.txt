@@ -1,0 +1,1 @@
+原工程 https://github.com/peppapighs/HE60 （v2.1）。R1 修改见投板复核。USB-C 的 R1 封装基于 KiCad 9.0.7 官方库 Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12，仅调整板边丝印。KiCad 库许可说明 https://www.kicad.org/libraries/license/ 。
